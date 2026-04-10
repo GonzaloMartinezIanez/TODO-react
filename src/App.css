@@ -1,0 +1,127 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-size: 1.2rem;
+  box-sizing: border-box;
+}
+
+#root{
+  display: flex;
+  flex-direction: column;
+  margin: 2rem;
+  align-items: center;
+}
+
+h1{
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+form{
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+form textarea {
+  padding: 0.5rem;
+  min-height: 2rem;
+  resize: vertical;
+}
+
+form input[type=submit] {
+  background-color: #824caf;
+  box-shadow: 0 0.5rem 1rem 0 #00000033;
+  color: white;
+  padding: 1rem;
+  margin: 1rem 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+form input[type=submit]:hover {
+  background-color: #8a27ab;
+  transition: 0.3s ease;
+}
+
+.filters{
+  display: flex;
+  flex-direction: row;
+  width: 50%;
+  justify-content: center;
+  margin: 1rem;
+}
+
+.filters button{
+  margin: 0rem 1rem;
+}
+
+button {
+  background-color: #aed5fc;
+  box-shadow: 0 0.5rem 1rem 0 #00000033;
+  border: none;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1rem;
+  border-radius: 0.8rem;
+  cursor: pointer;
+}
+
+button:disabled{
+  background-color: #3185d9;
+  transition: 0.3s ease;
+}
+
+form{
+  padding: 1rem;
+}
+
+ul{
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+li{
+  box-shadow: 0 0.5rem 1rem 0 #00000033;
+  transition: 0.3s ease;
+  margin: 1rem;
+  position: relative;
+  border-radius: 0.8rem;
+  width: 15rem;
+  text-align: center;
+  flex-wrap: nowrap;
+  height: 100%;
+}
+
+li:hover{
+  box-shadow: 0 1rem 2rem 0 #00000033;
+}
+
+li p{
+  margin: 1rem 1rem;
+}
+
+li button{
+  margin: 0.5rem;
+  background-color: #6b6b6b;
+}
+
+svg{
+  position: absolute;
+  right: 0;
+  top: 0;
+  margin: 0.5rem;
+  cursor: pointer;
+}
+
+svg:hover{
+  background-color: #00000010;
+  transition: 0.3s ease;
+}
