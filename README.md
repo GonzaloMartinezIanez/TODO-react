@@ -17,8 +17,11 @@ En esta aplicación se puede gestionar una lista de tareas completas y por hacer
 Para que la información de las tareas no se tenga que pasar por todos los componentes, se usa un contexto que permite a todos su componentes hijos acceder a los estados y funciones que necesiten.\
 También se ha hecho uso de carga perezosa en los componentes que pueden tardar un poco en generarse. Mientras no se han cargado por completo se renderiza un componente del paquete react-loading-indicators que muestra un círculo animado para enseñar al usuario de que todavía no se ha cargado completamente la web.
 
-### Demo
-La primera vez que se accede a la web, hay un formulario para añadir tareas y un texto que indica que no hay ninguna tarea.
+## Demo
+### Despliegue
+La aplicación está desplegada en el siguiente dominio: https://todo-react-lake-pi.vercel.app 
+
+La primera vez que se accede a la web, hay un formulario para añadir tareas y un texto que indica que no hay ninguna tarea.\
 ![Primer inicio](./Captura3.png)
 
 Cuando se van añadiendo tareas, se van listando en orden y el usuario puede decidir si se ha completado (verde) o está por completarse (rojo). Además, cada tarjeta tiene una basura para poder borrar la tarea.
